@@ -1,30 +1,27 @@
 Ootsy is a clone of Etsy - an online marketplace that connects sellers with buyers. The main use of Ootsy is for buying things that make you exclaim "Ooooo!".
 
 1. Hosting on Heroku (05/13/2022)
+2. User Authentication/Landing Page (05/16/2022 - 05/18/2022)
+* Users will be able to create an account, sign into their exist account and log out of a session.
+* A demo login will be available with full access to navigate the site without having to create an account.
+* In order to sign up a user must fill in their email and create a password.
+* Error messages will be shown if user fails to complete sign in properly. 
+* Users will be unable to add to cart, favorite and item or leave comments/reviews if they are not logged in.
+3. Product Listings
+* Every product will have its own show page.
+* Every show page will include a name, description, price, buy button, add to cart button, reviews, product picture.
+* All users, regardless of login status, will be able to view a product's show page.
+4. Shopping Cart
+* Logged in users will have a shopping cart.
+* The shopping cart can be updated by adding and removing items.
+5. Comments and Reviews
+* Logged in users will be able to comment on and review only products they have purchased.
+* Reviews will be displayed underneath each product's photo on its respective display page.
+6. ### Search
+* A search bar will be provided for users to find products by keywords.
+* Results found will display a thumbnail, price, description, rating, and free shipping status.
+* Selecting a result will redirect to the product's show page.
+7. ### Production README (05/26/2022)
 
-1. Hosting on Heroku (0.5 days)
-2. Splash/Authentication (3 days)
-Landing page from navigating to the root route will be the same between logged in and logged out users
-Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
-Users can use a demo login with full access to the site rather than creating a new account
-When signing up, users will be asked to provide information to populate their profile (email and password)
-If an invalid input is provided at any point in the sign up or log in process, appropriate error messages will be displayed. These will be cleared on navigating away from the form's page.
-Users cannot use certain features without logging in (add item to cart, add item to favorite, leave comment)
-3. Product Listings (1 days)
-Each product listing items get a show page in standardized format.
-Each show page includes the following (product pictures, name, descriptions, price, quantity, shipping details, buy button, star rating, feedbacks etc)
-Logged in/out users can view all product lists
-4. Shopping Cart & Checkout Process (2 days)
-Logged in users can add/remove/update items to shopping cart
-Logged in users can complete the checkout process
-Logged in users can view their order status
-5. Product Search (1 day)
-Users can search products by keywords in the search bar
-Search results will return by categories with (product name, price, star rating, thumbnail picture and limited descriptions)
-User can click on the product and redirect to the product show page
-6. Feedback (2 days)
-Logged in users can can leave feedback for items that previously purchased
-7. Production README (0.5 days)
-Bonus
 Auto Suggestion Search
 Add items to Favorite
