@@ -2,8 +2,6 @@ Welcome to the Ootsy wiki!
 
 # Welcome to Ootsy Design Documents
 
-***
-
 [Ootsy Live](#)
 
 * [MVP List](#)
