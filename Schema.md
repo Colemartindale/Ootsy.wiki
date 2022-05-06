@@ -12,45 +12,86 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
+* has many products, reviews and orders
+* has one cart
 
 ***
 
-### Product
+### Products
 
-| **column Name** | **Data Type** | **Details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `product_name`  | string        | not null, indexed     |
-| `description`   | text          | not null, indexed     |
-| `price`         | float         | not null              |
-| `category`      | string        | not null, indexed     |
-| `quantity`      | integer       | not null              |
-| `shop_id`       | integer       | not null, foreign key |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column Name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `product_name`  | string        | not null, indexed              |
+| `description`   | text          | not null, indexed              |
+| `price`         | float         | not null                       |
+| `category`      | string        | not null, indexed              |
+| `quantity`      | integer       | not null                       |
+| `shop_id`       | integer       | not null, foreign key, indexed |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
-* index on shop_id
+* index on shop_id, category, description, and product_name
 * shop_id references users
+* belongs to users
 
 ***
 
 ### Orders
 
-| **column Name** | **Data Type** | **Details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `product_id`    | integer       | not null, foreign key |
-| `shop_id`       | integer       | not null, foreign key |
-| `buyer_id`      | integer       | not null, foreign key |
-| `category`      | string        | not null, indexed     |
-| `status`        | string        | not null              |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column Name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `product_id`    | integer       | not null, foreign key, indexed |
+| `shop_id`       | integer       | not null, foreign key, indexed |
+| `buyer_id`      | integer       | not null, foreign key, indexed |
+| `category`      | string        | not null, indexed              |
+| `status`        | string        | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
-index on shop_id, buyer_id, and product_id
-product_id references products
-buyer_id references users
-shop_id references users
+* index on shop_id, buyer_id, product_id, and category
+* product_id references products
+* buyer_id references users
+* shop_id references users
+* belongs to users
+
+***
+
+### Cart
+
+| **column Name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `product_id`    | integer       | not null, foreign key, indexed |
+| `buyer_id`      | integer       | not null, foreign key          |
+| `quantity`      | integer       | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* index on product_id
+* product_id references products
+* buyer_id references users
+* belongs to users
+
+***
+
+### Reviews
+
+| **column Name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `buyer_id`      | integer       | not null, foreign key, indexed |
+| `rating`        | integer       | not null                       |
+| `product_id`    | integer       | not null, foreign key, indexed |
+| `comment`       | text          | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* index on buyer_id and product_id
+* buyer_id references users
+* product_id references product
+* belongs to user
 
 
 
