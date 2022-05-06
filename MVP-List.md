@@ -24,5 +24,5 @@ Ootsy is a clone of Etsy - an online marketplace that connects sellers with buye
 7. ### Production README (05/26/2022)
 
 ### Bonus
-Auto Suggestion Search
-Add items to Favorite
+* Auto Suggestion Search
+* Add items to Favorite
