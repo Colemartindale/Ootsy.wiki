@@ -1,6 +1,6 @@
-Ootsy is a clone of Etsy - an online marketplace that connects sellers with buyers. The main use of Ootsy is for buying things that make you exclaim "Ooooo!"
+Ootsy is a clone of Etsy - an online marketplace that connects sellers with buyers. The main use of Ootsy is for buying things that make you exclaim "Ooooo!".
 
-1. 
+1. Hosting on Heroku (05/13/2022)
 
 1. Hosting on Heroku (0.5 days)
 2. Splash/Authentication (3 days)
