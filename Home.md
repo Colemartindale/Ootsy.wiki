@@ -6,7 +6,7 @@ Welcome to the Ootsy wiki!
 
 * [MVP List](https://github.com/Colemartindale/Ootsy/wiki/MVP-List)
 * [Schema](https://github.com/Colemartindale/Ootsy/wiki/Schema)
-* [Sample State](#)
+* [Sample State](https://github.com/Colemartindale/Ootsy/wiki/Sample-State)
 * [Frontend Routes and Components](3)
 * [Backend Routes](#)
 
