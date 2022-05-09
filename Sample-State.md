@@ -1,107 +1,104 @@
 ```javascript
-{
-    entities {
+entities: {
             users: {
                 1: {
                     id: 1,
-                    email: "person1@gmail.com",
-                    fname: "Person One",
-                    productIds: [1,2,3]
+                    name: "Dennis",
+                    email: "dennis@sample.com",
+                    productIds: [1, 2]
                 },
 
                 2: {
                     id: 2,
-                    email: "person2@gmail.com",
-                    fname: "Person Two",
-                    productIds: [6,7,8]
-                },
+                    name: "Ernest",
+                    email: "ernest@sample.com",
+                    productIds: [3, 4]
+                }
             },
 
             products: {
                 1: {
                     id: 1,
-                    name: "Climbing Arch with Pillow, Baby standing walking toys",
-                    description: "The Wooden Climbing Arch provides an unique opportunity to meet toddlers developmental needs in a safe and supervised way.",
-                    price: $19.99,
-                    quantity: 20,
-                    details: "wood",
-                    category: "Baby & Toddler Toys",
-                    sellerId: 2,
+                    productName: "Fox McCloud Super Smash Bros Ultimate Amiibo",
+                    description: "Equipped with NFC tags, scan this little figurine to battle and train Fox McCloud. Level 
+                                  up as you go and see if you can defeat him.",
+                    price: $15.99,
+                    category: "Toys, Video Games",
+                    quantity: 50,
+                    details: "Star Fox, Video games, Nintendo, Smash Bros",
+                    shopId: 1
                 },
 
                 2: {
                     id: 2,
-                    name: "Small Bow and Arrows - Natural Wood Toy Bow",
-                    description: "Imaginative fun for archers of all ages, this bow and arrow is easy to use, safe to shoot, and exciting to play with! Arrows are tipped with soft wool balls and have painted stripes on the ends. Each has a notch to fit onto the bow string and a hole in the bow itself helps guide the arrow for even the youngest shooter to be successful.",
-                    price: $29.99,
-                    quantity: 30,
-                    details: "wood",
-                    category: "Baby & Toddler Toys",
-                    sellerId: 2,
+                    name: "Gamecube Controller",
+                    description: "With notches around the joystick this controller will give any gamer the precision they 
+                                  need for success",
+                    price: $59.99,
+                    category: "Video Games, Controllers",
+                    quantity: 10,
+                    details: "Video Games, Controllers, Nintendo, GameCube, Switch",
+                    shopId: 2,
+                }
+            },
+
+            orders: {
+                1: {
+                    productId: 1,
+                    shopId: 1,
+                    buyerId: 2,
+                    orderDate: "5/13/2022"
+                },
+
+                2: {
+                    productId: 1,
+                    shopId: 2,
+                    buyerId: 1,
+                    order_date: "6/10/2022"
+                }
+            },
+
+            cart: {
+                1: {
+                    productId: 1,
+                    quantity: 20
+                },
+
+                2: {
+                    productId: 2,
+                    quantity: 5
                 }
             },
 
             reviews: {
                 1: {
-                    id: 1
-                    buyerId: 3, 
-                    productId: 2
-                    rating: 4, 
-                    comments: "my daughter loves this so much."
+                    id: 1,
+                    buyerId: 1, 
+                    productId: 1,
+                    rating: 5, 
+                    comment: "These madmen have done it again, they've constructed the most glorious replica of Fox 
+                              McCloud I've ever seen."
                 },
            
                 2: {
-                    id: 2
+                    id: 2,
                     buyerId: 2,
-                    productId: 10 
-                    rating: 5, 
-                    feedback: "best toy ever"
-                },
-
-                3: {
-                    id: 3
-                    buyerId: 1, 
-                    rating: 2, 
-                    feedback: "smelly paint."
+                    productId: 2, 
+                    rating: 1, 
+                    feedback: "Can't believe these bozos would still be selling a 20 year old controller thats not even 
+                               ergonomic. >:("
                 }
-            }
-
-            orders: {
-                1: {
-                    productId: 1,
-                    seller_id: 2,
-                    buyer_id: 1,
-                    order_date: "2/10/2022"
-                }
-
-                2: {
-                    productId: 1,
-                    seller_id: 2,
-                    buyer_id: 1,
-                    order_date: "2/11/2022"
-                },
             },
 
-            cart: {
-                1: {
-                    productId: 2,
-                    quantity: 3
-                },
-
-                2: {
-                    productId: 3,
-                    quantity: 1
-                }
-            }
-        
-    ui: {
-        modalOpen: true/false
-    },
-
-    errors: {
-            login: ["Incorrect username/password combination"],
-            feedbackForm: ["form cannot be blank"]
-    },
-
-    session: { currentUser: user }           
-}
+            ui: {
+                loading: true/false,
+                modal: true/false
+            },
+            errors: {
+                login: ["Incorrect username/password combination"],
+                cartForm: ["Invalid quantity"],
+            },
+            session: { 
+                currentUserId: 13 
+            }    
+    }
