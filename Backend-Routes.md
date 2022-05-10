@@ -1,8 +1,8 @@
 ## HTML
-  *`GET /` - StaticPagesController#root
+  * `GET /` - StaticPagesController#root
 ## API Endpoints
 `users`
-    *`POST /api/users` - sign up
+    * `POST /api/users` - sign up
     * `GET /api/users/userId` - gets shop show page
 `session`
     * `POST /api/session` - log in
