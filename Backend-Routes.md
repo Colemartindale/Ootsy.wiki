@@ -11,12 +11,12 @@
     * `GET /api/products/:productId` - returns product clicked
 ### `orders`
     * `GET /api/orders/:orderId` - returns order
-`carts`
+### `carts`
     *`GET /api/carts/:cartId` - gets current user's cart
   * `PATCH /api/carts/:cartId` - updates user's cart
   * `DELETE /api/carts/:cartId` - deletes user's cart
   * `POST /api/carts` - creates cart for current user
-`reviews`
+### `reviews`
   * `GET /api/reviews` - shows reviews for current product
   * `PATCH /api/reviews/:reviewId` - allows user to update a review they've written
   * `DELETE /api/reviews/:reviewId` - allows user to delete written reviews
