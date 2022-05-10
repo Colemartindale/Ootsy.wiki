@@ -1,18 +1,18 @@
 ## HTML
-  * `GET /` - StaticPagesController#root
+  *`GET /` - StaticPagesController#root
 ## API Endpoints
 `users`
-    * `POST /api/users` - sign up
+    *`POST /api/users` - sign up
     * `GET /api/users/userId` - gets shop show page
 `session`
     * `POST /api/session` - log in
     * `DELETE /api/session` - log out
 `products`
-  * `GET /api/products/:productId` - returns product clicked
+    * `GET /api/products/:productId` - returns product clicked
 `orders`
-  * `GET /api/orders/:orderId` - returns order
+    * `GET /api/orders/:orderId` - returns order
 `carts`
-  * `GET /api/carts/:cartId` - gets current user's cart
+    *`GET /api/carts/:cartId` - gets current user's cart
   * `PATCH /api/carts/:cartId` - updates user's cart
   * `DELETE /api/carts/:cartId` - deletes user's cart
   * `POST /api/carts` - creates cart for current user
