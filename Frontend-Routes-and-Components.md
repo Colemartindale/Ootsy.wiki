@@ -6,8 +6,8 @@
 * `/products/:productId`
     * ProductShow
     * ProductOrderForm
-    * CommentsShow
-    * CommentsForm
+    * ReviewsShow
+    * ReviewsForm
 * `/cart/:cartId`
     * CartShow
     * CartForm
