@@ -2,11 +2,11 @@
   * `GET /` - StaticPagesController#root
 ## API Endpoints
 `users`
-  * `POST /api/users` - sign up
-  * `GET /api/users/userId` - gets shop show page
+    * `POST /api/users` - sign up
+    * `GET /api/users/userId` - gets shop show page
 `session`
-  * `POST /api/session` - log in
-  * `DELETE /api/session` - log out
+    * `POST /api/session` - log in
+    * `DELETE /api/session` - log out
 `products`
   * `GET /api/products/:productId` - returns product clicked
 `orders`
