@@ -1,6 +1,8 @@
 * `/`
     * Landing Page
     * SessionForm
+* `/users/:userId`
+    * ShopShow
 * `/products/:productId`
     * ProductShow
     * ProductOrderForm
