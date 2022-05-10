@@ -1,13 +1,13 @@
-* /
+* `/`
     * Landing Page
     * SessionForm
-* /products/:productId
+* `/products/:productId`
     * ProductShow
     * ProductOrderForm
     * CommentsShow
     * CommentsForm
-* /cart
+* `/cart/:cartId`
     * CartShow
     * CartForm
-* /search
+* `/search`
     * SearchData
