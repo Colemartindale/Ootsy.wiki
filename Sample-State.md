@@ -25,7 +25,7 @@ entities: {
                     price: $15.99,
                     category: "Toys, Video Games",
                     quantity: 50,
-                    details: "Star Fox, Video games, Nintendo, Smash Bros",
+                    tags: "Star Fox, Video games, Nintendo, Smash Bros",
                     shopId: 1
                 },
 
@@ -37,7 +37,7 @@ entities: {
                     price: $59.99,
                     category: "Video Games, Controllers",
                     quantity: 10,
-                    details: "Video Games, Controllers, Nintendo, GameCube, Switch",
+                    tags: "Video Games, Controllers, Nintendo, GameCube, Switch",
                     shopId: 2,
                 }
             },
@@ -61,11 +61,13 @@ entities: {
             cart: {
                 1: {
                     productId: 1,
+                    userId: 1,
                     quantity: 20
                 },
 
                 2: {
                     productId: 2,
+                    userId: 2,
                     quantity: 5
                 }
             },
@@ -85,7 +87,7 @@ entities: {
                     buyerId: 2,
                     productId: 2, 
                     rating: 1, 
-                    feedback: "Can't believe these bozos would still be selling a 20 year old controller thats not even 
+                    comment: "Can't believe these bozos would still be selling a 20 year old controller thats not even 
                                ergonomic. >:("
                 }
             },
