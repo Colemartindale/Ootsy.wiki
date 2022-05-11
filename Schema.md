@@ -27,6 +27,7 @@
 | `price`         | float         | not null                       |
 | `category`      | string        | not null, indexed              |
 | `quantity`      | integer       | not null                       |
+| `tags`          | string        | not null
 | `shop_id`       | integer       | not null, foreign key, indexed |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
