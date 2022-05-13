@@ -10,6 +10,9 @@
 ### `products`
   * `GET /api/products/:productId` - returns product clicked along with the product's reviews
   * `GET /api/products` - returns product index page
+### `categories`
+  * `GET /api/categories/:categoryId` - returns products under corresponding category
+  * `GET /api/categories` - returns category index page
 ### `orders`
   * `GET /api/orders/:orderId` - returns order
   * `GET /api/orders` - returns order index filtered by user
