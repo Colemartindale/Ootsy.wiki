@@ -13,9 +13,9 @@
   * `GET /api/orders/:orderId` - returns order
   * `GET /api/orders` - returns order index filtered by user
 ### `cart_items`
-  * `GET /api/cart_items/:cartId` - gets current user's cart
-  * `PATCH /api/cart_items/:cartId` - updates user's cart
-  * `DELETE /api/cart_items/:cartId` - deletes user's cart
+  * `GET /api/cart_items` - gets current user's cart
+  * `PATCH /api/cart_items` - updates user's cart
+  * `DELETE /api/cart_items` - deletes user's cart
   * `POST /api/cart_items` - creates cart for current user
 ### `reviews`
   * `GET /api/reviews` - shows reviews for current product
