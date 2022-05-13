@@ -25,9 +25,9 @@
 | `product_name`  | string        | not null, indexed              |
 | `description`   | text          | not null, indexed              |
 | `price`         | float         | not null                       |
-| `category`      | string        | not null, indexed              |
+| `category_id`   | integer       | not null, indexed              |
 | `quantity`      | integer       | not null                       |
-| `tags`          | string        | not null
+| `tags`          | string        | not null                       |
 | `shop_id`       | integer       | not null, foreign key, indexed |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -36,10 +36,15 @@
 * shop_id references users
 * belongs to users
 
+
+categories
+* category
+* I’d
+
 ***
 
 order 
-* buyer I’d
+* buyer Id
 * I’d
 
 ### `order_items`
