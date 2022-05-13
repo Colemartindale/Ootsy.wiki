@@ -35,17 +35,27 @@
 * index on shop_id, category, description, and product_name
 * shop_id references users
 * belongs to users
-
-
-categories
-* category
-* I’d
+* has one category
 
 ***
 
-order 
+| **column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `category_name` | string        | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* index on category_name
+* has many products
+index route
+show route
+
+***
+
+orders 
 * buyer Id
 * I’d
+index route by user
 
 ### `order_items`
 
