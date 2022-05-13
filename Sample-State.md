@@ -58,7 +58,7 @@ entities: {
                 }
             },
 
-            cart: {
+            cart_items: {
                 1: {
                     productId: 1,
                     userId: 1,
