@@ -49,8 +49,6 @@
 | `updated_at`    | datetime      | not null              |
 * index on category_name
 * has many products
-index route
-show route
 
 ***
 
@@ -63,7 +61,6 @@ show route
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * belongs to user
-index route by user
 
 ***
 
