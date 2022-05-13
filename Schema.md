@@ -39,6 +39,8 @@
 
 ***
 
+### `categories`
+
 | **column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -52,10 +54,18 @@ show route
 
 ***
 
-orders 
-* buyer Id
-* I’d
+### `orders`
+
+| **column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `buyer_id`      | integer       | not null, foreign key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* belongs to user
 index route by user
+
+***
 
 ### `order_items`
 
