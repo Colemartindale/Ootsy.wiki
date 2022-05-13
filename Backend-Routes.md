@@ -8,7 +8,8 @@
   * `POST /api/session` - log in
   * `DELETE /api/session` - log out
 ### `products`
-  * `GET /api/products/:productId` - returns product clicked
+  * `GET /api/products/:productId` - returns product clicked along with the product's reviews
+  * `GET /api/products` - returns product index page
 ### `orders`
   * `GET /api/orders/:orderId` - returns order
   * `GET /api/orders` - returns order index filtered by user
@@ -18,7 +19,6 @@
   * `DELETE /api/cart_items/:cart_itemId` - deletes user's cart
   * `POST /api/cart_items` - creates cart for current user
 ### `reviews`
-  * `GET /api/reviews` - shows reviews for current product
   * `PATCH /api/reviews/:reviewId` - allows user to update a review they've written
   * `DELETE /api/reviews/:reviewId` - allows user to delete written reviews
   * `POST /api/reviews` - allows user to write a review on products they've purchased
