@@ -13,7 +13,7 @@
   * `GET /api/orders/:orderId` - returns order
   * `GET /api/orders` - returns order index filtered by user
 ### `carts`
-  *`GET /api/carts/:cartId` - gets current user's cart
+  * `GET /api/carts/:cartId` - gets current user's cart
   * `PATCH /api/carts/:cartId` - updates user's cart
   * `DELETE /api/carts/:cartId` - deletes user's cart
   * `POST /api/carts` - creates cart for current user
