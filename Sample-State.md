@@ -42,17 +42,29 @@ entities: {
                 }
             },
 
-            orders: {
+            order_items: {
                 1: {
                     productId: 1,
                     shopId: 1,
+                    orderId: 1
+                    orderDate: "5/13/2022"
+                },
+
+                2: {
+                    productId: 2,
+                    shopId: 2,
+                    orderId: 2
+                    order_date: "6/10/2022"
+                }
+            },
+
+            orders: {
+                1: {
                     buyerId: 2,
                     orderDate: "5/13/2022"
                 },
 
                 2: {
-                    productId: 1,
-                    shopId: 2,
                     buyerId: 1,
                     order_date: "6/10/2022"
                 }
@@ -61,13 +73,13 @@ entities: {
             cart_items: {
                 1: {
                     productId: 1,
-                    userId: 1,
+                    buyerId: 1,
                     quantity: 20
                 },
 
                 2: {
                     productId: 2,
-                    userId: 2,
+                    buyerId: 2,
                     quantity: 5
                 }
             },
