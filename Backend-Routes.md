@@ -11,6 +11,7 @@
   * `GET /api/products/:productId` - returns product clicked
 ### `orders`
   * `GET /api/orders/:orderId` - returns order
+  * `GET /api/orders` - returns order index
 ### `carts`
   *`GET /api/carts/:cartId` - gets current user's cart
   * `PATCH /api/carts/:cartId` - updates user's cart
