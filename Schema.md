@@ -75,12 +75,11 @@ index route by user
 | `product_id`    | integer       | not null, foreign key, indexed |
 | `shop_id`       | integer       | not null, foreign key, indexed |
 | `buyer_id`      | integer       | not null, foreign key, indexed |
-| `category`      | string        | not null, indexed              |
 | `status`        | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on shop_id, buyer_id, product_id, and category
+* index on shop_id, buyer_id, and product_id
 * product_id references products
 * buyer_id references users
 * shop_id references users
