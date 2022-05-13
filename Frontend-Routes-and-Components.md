@@ -8,7 +8,7 @@
     * ProductOrderForm
     * ReviewsShow
     * ReviewsForm
-* `/cart/:cartId`
+* `/cart_items/:cartItemsId`
     * CartShow
     * CartForm
 * `/search`
