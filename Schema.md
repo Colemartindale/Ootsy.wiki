@@ -109,14 +109,14 @@
 | `id`            | integer       | not null, primary key          |
 | `buyer_id`      | integer       | not null, foreign key, indexed |
 | `rating`        | integer       | not null                       |
-| `product_id`    | integer       | not null, foreign key, indexed |
-| `comment`       | text          | not null                       |
+| `listing_id`    | integer       | not null, foreign key, indexed |
+| `body`          | text          | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on buyer_id and product_id
+* index on buyer_id and listing_id
 * buyer_id references users
-* product_id references product
+* listing_id references product
 * belongs to user
 
 
