@@ -89,7 +89,7 @@
 | **column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `product_id`    | integer       | not null, foreign key, indexed |
+| `listing_id`    | integer       | not null, foreign key, indexed |
 | `buyer_id`      | integer       | not null, foreign key          |
 | `quantity`      | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
