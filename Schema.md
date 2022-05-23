@@ -17,12 +17,12 @@
 
 ***
 
-### `products`
+### `listings`
 
 | **column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `product_name`  | string        | not null, indexed              |
+| `listing_name`  | string        | not null, indexed              |
 | `description`   | text          | not null, indexed              |
 | `price`         | float         | not null                       |
 | `category_id`   | integer       | not null, indexed              |
