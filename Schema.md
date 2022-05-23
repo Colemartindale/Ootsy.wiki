@@ -12,7 +12,7 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
-* has many products, reviews and orders
+* has many listings, reviews and orders
 * has one cart
 
 ***
@@ -32,7 +32,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on shop_id, category, description, and product_name
+* index on shop_id, category, description, and listing_name
 * shop_id references users
 * belongs to users
 * has one category
@@ -48,7 +48,7 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on category_name
-* has many products
+* has many listings
 
 ***
 
@@ -69,15 +69,15 @@
 | **column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `product_id`    | integer       | not null, foreign key, indexed |
+| `listing_id`    | integer       | not null, foreign key, indexed |
 | `shop_id`       | integer       | not null, foreign key, indexed |
 | `buyer_id`      | integer       | not null, foreign key, indexed |
 | `status`        | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on shop_id, buyer_id, and product_id
-* product_id references products
+* index on shop_id, buyer_id, and listing_id
+* listing_id references listings
 * buyer_id references users
 * shop_id references users
 * belongs to users
@@ -95,8 +95,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* index on product_id
-* product_id references products
+* index on listing_id
+* listing_id references listings
 * buyer_id references users
 * belongs to users
 
@@ -116,7 +116,7 @@
 
 * index on buyer_id and listing_id
 * buyer_id references users
-* listing_id references product
+* listing_id references listing
 * belongs to user
 
 
